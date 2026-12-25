@@ -1,0 +1,4 @@
+build/
+* .class
+*.class
+src/main/webapp/WEB-INF/lib/java project/
